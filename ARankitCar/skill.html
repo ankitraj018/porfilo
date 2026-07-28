@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Skills | Ankit Raj</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#050816,#0f172a,#111827);
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:500px;
+
+height:500px;
+
+left:-200px;
+
+top:-200px;
+
+background:#00c6ff;
+
+filter:blur(180px);
+
+opacity:.25;
+
+z-index:-1;
+
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+width:500px;
+
+height:500px;
+
+right:-200px;
+
+bottom:-200px;
+
+background:#ff0066;
+
+filter:blur(180px);
+
+opacity:.25;
+
+z-index:-1;
+
+}
+
+nav{
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(15px);
+
+position:sticky;
+
+top:0;
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:bold;
+
+color:#00c6ff;
+
+}
+
+.logo span{
+
+color:#ff0066;
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:35px;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+color:#00c6ff;
+
+}
+
+.title{
+
+text-align:center;
+
+padding:80px 20px 40px;
+
+}
+
+.title h1{
+
+font-size:60px;
+
+margin-bottom:15px;
+
+}
+
+.title p{
+
+font-size:20px;
+
+color:#cbd5e1;
+
+}
+
+.skill-grid{
+
+padding:40px 8% 100px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:35px;
+
+}
+
+.skill-card{
+
+background:rgba(255,255,255,.08);
+
+border-radius:25px;
+
+padding:35px;
+
+backdrop-filter:blur(20px);
+
+transition:.4s;
+
+box-shadow:0 0 20px rgba(0,0,0,.3);
+
+}
+
+.skill-card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 0 30px #00c6ff;
+
+}
+
+.icon{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+color:#00c6ff;
+
+}
+
+.skill-card h2{
+
+margin-bottom:15px;
+
+}
+
+.skill-card p{
+
+color:#d1d5db;
+
+margin-bottom:20px;
+
+}
+
+.bar{
+
+width:100%;
+
+height:12px;
+
+background:#222;
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+.progress{
+
+height:100%;
+
+width:0;
+
+background:linear-gradient(90deg,#00c6ff,#ff0066);
+
+border-radius:30px;
+
+transition:2s;
+
+}
+
+.percent{
+
+text-align:right;
+
+margin-top:10px;
+
+font-weight:bold;
+
+color:#00e5ff;
+
+}
+
+@media(max-width:768px){
+
+.title h1{
+
+font-size:42px;
+
+}
+
+nav ul{
+
+display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Ankit<span>Raj</span></div>
+
+<ul>
+
+<li><a href="home.html">Home</a></li>
+
+<li><a href="profile.html">Profile</a></li>
+
+<li><a href="skill.html">Skills</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="title">
+
+<h1>💻 My Technical Skills</h1>
+
+<p>
+
+Technologies I use to build modern websites and applications.
+
+</p>
+
+</section>
+
+<section class="skill-grid">
+
+<div class="skill-card">
+
+<div class="icon"><i class="fab fa-html5"></i></div>
+
+<h2>HTML5</h2>
+
+<p>Building semantic and responsive web pages.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="95%"></div>
+
+</div>
+
+<div class="percent">95%</div>
+
+</div>
+
+<div class="skill-card">
+
+<div class="icon"><i class="fab fa-css3-alt"></i></div>
+
+<h2>CSS3</h2>
+
+<p>Creating beautiful and responsive user interfaces.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="90%"></div>
+
+</div>
+
+<div class="percent">90%</div>
+
+</div>
+
+<div class="skill-card">
+
+<div class="icon"><i class="fab fa-js"></i></div>
+
+<h2>JavaScript</h2>
+
+<p>Interactive websites and modern web applications.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="85%"></div>
+
+</div>
+
+<div class="percent">85%</div>
+
+</div>
+
+<div class="skill-card">
+
+<div class="icon"><i class="fab fa-python"></i></div>
+
+<h2>Python</h2>
+
+<p>Automation, scripting and backend development.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="90%"></div>
+
+</div>
+
+<div class="percent">90%</div>
+
+</div>
+
+<div class="skill-card">
+
+<div class="icon"><i class="fab fa-java"></i></div>
+
+<h2>Java</h2>
+
+<p>Object-oriented programming and desktop applications.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="85%"></div>
+
+</div>
+
+<div class="percent">85%</div>
+
+</div>
+
+<div class="skill-card">
+
+<div class="icon"><i class="fas fa-leaf"></i></div>
+
+<h2>Django</h2>
+
+<p>Powerful backend framework for Python.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="80%"></div>
+
+</div>
+
+<div class="percent">80%</div>
+
+</div>
+
+<div class="skill-card">
+
+<div class="icon"><i class="fab fa-react"></i></div>
+
+<h2>React JS</h2>
+
+<p>Building fast and modern single-page applications.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="80%"></div>
+
+</div>
+
+<div class="percent">80%</div>
+
+</div>
+
+<div class="skill-card">
+
+<div class="icon"><i class="fas fa-database"></i></div>
+
+<h2>SQL Database</h2>
+
+<p>Managing and querying relational databases efficiently.</p>
+
+<div class="bar">
+
+<div class="progress" data-width="88%"></div>
+
+</div>
+
+<div class="percent">88%</div>
+
+</div>
+
+</section>
+<!-- =================== ACHIEVEMENTS =================== -->
+
+<section class="achievement">
+
+    <h1 class="heading">My Achievements</h1>
+
+    <div class="counter-container">
+
+        <div class="counter-card">
+            <i class="fas fa-code"></i>
+            <h2 id="project">0</h2>
+            <p>Projects Completed</p>
+        </div>
+
+        <div class="counter-card">
+            <i class="fas fa-certificate"></i>
+            <h2 id="certificate">0</h2>
+            <p>Certificates</p>
+        </div>
+
+        <div class="counter-card">
+            <i class="fas fa-laptop-code"></i>
+            <h2 id="technology">0</h2>
+            <p>Technologies</p>
+        </div>
+
+        <div class="counter-card">
+            <i class="fas fa-clock"></i>
+            <h2 id="experience">0</h2>
+            <p>Hours of Practice</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================== LEARNING =================== -->
+
+<section class="learning">
+
+<h1 class="heading">Learning Journey</h1>
+
+<div class="timeline">
+
+<div class="step">HTML</div>
+
+<div class="arrow">⬇</div>
+
+<div class="step">CSS</div>
+
+<div class="arrow">⬇</div>
+
+<div class="step">JavaScript</div>
+
+<div class="arrow">⬇</div>
+
+<div class="step">React</div>
+
+<div class="arrow">⬇</div>
+
+<div class="step">Python</div>
+
+<div class="arrow">⬇</div>
+
+<div class="step">Django</div>
+
+<div class="arrow">⬇</div>
+
+<div class="step">SQL</div>
+
+</div>
+
+</section>
+
+<!-- =================== FOOTER =================== -->
+
+<footer>
+
+<h2>Thank You ❤️</h2>
+
+<p>Designed & Developed by <b>Ankit Raj</b></p>
+
+<div class="footer-icons">
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+</div>
+
+</footer>
+
+<style>
+
+/* =================== Heading =================== */
+
+.heading{
+
+text-align:center;
+
+font-size:55px;
+
+margin-bottom:60px;
+
+color:white;
+
+}
+
+/* =================== Counter =================== */
+
+.achievement{
+
+padding:100px 8%;
+
+}
+
+.counter-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+gap:30px;
+
+}
+
+.counter-card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+.counter-card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 0 30px cyan;
+
+}
+
+.counter-card i{
+
+font-size:45px;
+
+color:#00c6ff;
+
+margin-bottom:20px;
+
+}
+
+.counter-card h2{
+
+font-size:55px;
+
+margin-bottom:10px;
+
+}
+
+/* =================== Timeline =================== */
+
+.learning{
+
+padding:100px 8%;
+
+}
+
+.timeline{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+align-items:center;
+
+gap:18px;
+
+}
+
+.step{
+
+padding:18px 35px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:40px;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+.step:hover{
+
+background:#00c6ff;
+
+transform:scale(1.1);
+
+}
+
+.arrow{
+
+font-size:30px;
+
+color:#00c6ff;
+
+}
+
+/* =================== Footer =================== */
+
+footer{
+
+margin-top:80px;
+
+padding:50px;
+
+text-align:center;
+
+background:#020617;
+
+}
+
+.footer-icons{
+
+margin-top:20px;
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+}
+
+.footer-icons a{
+
+width:55px;
+
+height:55px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.08);
+
+color:white;
+
+text-decoration:none;
+
+font-size:22px;
+
+transition:.4s;
+
+}
+
+.footer-icons a:hover{
+
+background:#00c6ff;
+
+transform:translateY(-8px);
+
+}
+
+</style>
+
+<script>
+
+/* ================= Progress Animation ================= */
+
+const progress=document.querySelectorAll(".progress");
+
+window.addEventListener("load",()=>{
+
+progress.forEach(bar=>{
+
+bar.style.width=bar.dataset.width;
+
+});
+
+});
+
+/* ================= Counter Animation ================= */
+
+function counter(id,max){
+
+let count=0;
+
+const element=document.getElementById(id);
+
+const timer=setInterval(()=>{
+
+count++;
+
+element.innerHTML=count+"+";
+
+if(count>=max){
+
+clearInterval(timer);
+
+}
+
+},30);
+
+}
+
+counter("project",20);
+
+counter("certificate",15);
+
+counter("technology",8);
+
+counter("experience",1000);
+
+</script>
+
+</body>
+</html>

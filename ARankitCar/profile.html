@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ankit Raj | Profile</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#050816;
+color:white;
+overflow-x:hidden;
+
+}
+
+/*================ BACKGROUND =================*/
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+left:-20%;
+top:-20%;
+
+width:600px;
+height:600px;
+
+background:#00c6ff;
+
+filter:blur(180px);
+
+opacity:.25;
+
+animation:move1 10s infinite alternate;
+
+z-index:-2;
+
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+right:-20%;
+bottom:-20%;
+
+width:500px;
+height:500px;
+
+background:#ff0066;
+
+filter:blur(170px);
+
+opacity:.20;
+
+animation:move2 10s infinite alternate;
+
+z-index:-2;
+
+}
+
+@keyframes move1{
+
+100%{
+
+transform:translate(180px,120px);
+
+}
+
+}
+
+@keyframes move2{
+
+100%{
+
+transform:translate(-160px,-120px);
+
+}
+
+}
+
+/*================ NAVBAR =================*/
+
+nav{
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+position:fixed;
+
+top:0;
+
+background:rgba(0,0,0,.25);
+
+backdrop-filter:blur(18px);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-size:32px;
+
+font-weight:bold;
+
+color:#00c6ff;
+
+}
+
+.logo span{
+
+color:#ff0066;
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:35px;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+transition:.3s;
+
+font-size:17px;
+
+}
+
+nav ul li a:hover{
+
+color:#00c6ff;
+
+}
+
+/*================ HERO =================*/
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:120px 8%;
+
+gap:60px;
+
+flex-wrap:wrap;
+
+}
+
+.left{
+
+flex:1;
+
+min-width:320px;
+
+}
+
+.left h3{
+
+font-size:25px;
+
+color:#00c6ff;
+
+margin-bottom:15px;
+
+}
+
+.left h1{
+
+font-size:65px;
+
+line-height:80px;
+
+margin-bottom:20px;
+
+}
+
+.left h1 span{
+
+color:#00c6ff;
+
+}
+
+.typing{
+
+font-size:28px;
+
+font-weight:600;
+
+height:40px;
+
+color:#ff0066;
+
+margin-bottom:25px;
+
+}
+
+.left p{
+
+line-height:30px;
+
+color:#cbd5e1;
+
+font-size:18px;
+
+margin-bottom:35px;
+
+}
+
+.btn{
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:17px;
+
+font-weight:bold;
+
+margin-right:15px;
+
+transition:.4s;
+
+}
+
+.btn1{
+
+background:#00c6ff;
+
+color:white;
+
+}
+
+.btn2{
+
+background:#ff0066;
+
+color:white;
+
+}
+
+.btn:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 0 25px cyan;
+
+}
+
+/*================ IMAGE =================*/
+
+.right{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+min-width:300px;
+
+}
+
+.profile-box{
+
+width:380px;
+
+height:380px;
+
+border-radius:50%;
+
+padding:10px;
+
+background:linear-gradient(45deg,#00c6ff,#ff0066);
+
+animation:rotate 8s linear infinite;
+
+}
+
+.profile-box img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+border-radius:50%;
+
+border:8px solid #050816;
+
+}
+
+@keyframes rotate{
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/*================ SOCIAL =================*/
+
+.social{
+
+margin-top:35px;
+
+display:flex;
+
+gap:20px;
+
+}
+
+.social a{
+
+width:55px;
+
+height:55px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.08);
+
+color:white;
+
+font-size:22px;
+
+transition:.4s;
+
+text-decoration:none;
+
+backdrop-filter:blur(10px);
+
+}
+
+.social a:hover{
+
+background:#00c6ff;
+
+transform:translateY(-8px);
+
+}
+
+/*================ ABOUT =================*/
+
+.about{
+
+padding:100px 8%;
+
+}
+
+.title{
+
+font-size:45px;
+
+text-align:center;
+
+margin-bottom:50px;
+
+}
+
+.about-card{
+
+background:rgba(255,255,255,.08);
+
+padding:45px;
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+line-height:35px;
+
+font-size:18px;
+
+color:#d1d5db;
+
+}
+
+/*================ SKILLS =================*/
+
+.skills{
+
+padding:100px 8%;
+
+}
+
+.skill{
+
+margin-bottom:35px;
+
+}
+
+.skill h3{
+
+margin-bottom:10px;
+
+}
+
+.bar{
+
+width:100%;
+
+height:14px;
+
+background:#222;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+.progress{
+
+height:100%;
+
+width:0;
+
+background:linear-gradient(90deg,#00c6ff,#ff0066);
+
+border-radius:20px;
+
+transition:2s;
+
+}
+
+/*================ RESPONSIVE =================*/
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+}
+
+.left h1{
+
+font-size:45px;
+line-height:50px;
+
+}
+
+.profile-box{
+
+width:270px;
+height:270px;
+
+}
+
+nav ul{
+
+display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Ankit<span>Raj</span></div>
+
+<ul>
+
+<li><a href="home.html">Home</a></li>
+<li><a href="profile.html">About</a></li>
+<li><a href="skill.html">Skills</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<h3>Hello, I'm</h3>
+
+<h1>Ankit <span>Raj</span></h1>
+
+<div class="typing" id="typing"></div>
+
+<p>
+
+Welcome to my professional portfolio. I'm an MCA student (2026–2028), a web developer, and a content creator who enjoys building modern websites and learning new technologies.
+
+</p>
+
+<a href="ankit(resume) .pdf" download class="btn btn1">
+    Download CV
+</a>
+
+<button class="btn btn2" onclick="window.location.href='contact.html'">
+    Contact Me
+</button>
+<div class="social">
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+<a href="https://www.instagram.com/ar_ankit_018?igsh=cWcyNnNheGhtZDZo"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/share/18zu8XSKHc/"><i class="fab fa-facebook-f"></i></a>
+<a href="https://t.me/+918800632972"><i class="fab fa-telegram"></i></a>
+<a href="https://www.linkedin.com/in/ankit-raj-547795294?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fab fa-linkedin-in"></i></a>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="profile-box">
+
+<img src="images/ankit08.jpg.jpeg">
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h1 class="title">About Me</h1>
+
+<div class="about-card">
+
+<h2>Ankit Raj</h2>
+
+<br>
+
+<p>
+
+🎓 MCA Student (2026–2028)
+
+<br><br>
+
+💻 Passionate Web Developer
+
+<br><br>
+
+🎥 Content Creator
+
+<br><br>
+
+🚀 Interested in HTML, CSS, JavaScript, Python, Django and Full Stack Development.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="skills">
+
+<h1 class="title">My Skills</h1>
+
+<div class="skill">
+
+<h3>HTML</h3>
+
+<div class="bar">
+
+<div class="progress" style="width:95%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>CSS</h3>
+
+<div class="bar">
+
+<div class="progress" style="width:90%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>JavaScript</h3>
+
+<div class="bar">
+
+<div class="progress" style="width:85%"></div>
+
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>Python</h3>
+
+<div class="bar">
+
+<div class="progress" style="width:80%"></div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= EDUCATION ================= -->
+
+<section class="education">
+
+    <h1 class="title">Education</h1>
+
+    <div class="timeline">
+
+        <div class="timeline-card">
+            <h2>🎓 Master of Computer Applications</h2>
+            <h3>2026 - 2028</h3>
+            <p>Currently pursuing MCA with focus on Web Development, Programming, Database Management, and Software Engineering.</p>
+        </div>
+
+        <div class="timeline-card">
+            <h2>💻 Web Development</h2>
+            <h3>Frontend Developer</h3>
+            <p>HTML, CSS, JavaScript, Bootstrap, Responsive Design and Modern UI Development.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section class="achievement">
+
+<h1 class="title">Achievements</h1>
+
+<div class="counter-box">
+
+<div class="counter-card">
+<h2 id="c1">0</h2>
+<p>Projects</p>
+</div>
+
+<div class="counter-card">
+<h2 id="c2">0</h2>
+<p>Certificates</p>
+</div>
+
+<div class="counter-card">
+<h2 id="c3">0</h2>
+<p>Subscribers</p>
+</div>
+
+<div class="counter-card">
+<h2 id="c4">0</h2>
+<p>Videos</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact">
+
+<h1 class="title">Contact Me</h1>
+
+<div class="contact-card">
+
+<p>📧 Email : yourmail@gmail.com</p>
+
+<p>📱 Phone : +91-XXXXXXXXXX</p>
+
+<p>📍 India</p>
+
+<div class="social big">
+
+<a href="https://www.youtube.com/@ankitraj4911/shorts"><i class="fab fa-youtube"></i></a>
+<a href="https://www.instagram.com/ar_ankit_018?igsh=cWcyNnNheGhtZDZo"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/share/18zu8XSKHc/"><i class="fab fa-facebook-f"></i></a>
+<a href="https://t.me/+918800632972"><i class="fab fa-telegram"></i></a>
+<a href="https://www.linkedin.com/in/ankit-raj-547795294?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fab fa-linkedin-in"></i></a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>Made with ❤️ by Ankit Raj</h2>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+<style>
+
+/*========== EDUCATION ==========*/
+
+.education{
+
+padding:100px 8%;
+
+}
+
+.timeline{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+gap:30px;
+
+}
+
+.timeline-card{
+
+background:rgba(255,255,255,.08);
+
+padding:35px;
+
+border-radius:20px;
+
+backdrop-filter:blur(12px);
+
+transition:.4s;
+
+}
+
+.timeline-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 25px cyan;
+
+}
+
+/*========== COUNTERS ==========*/
+
+.achievement{
+
+padding:100px 8%;
+
+}
+
+.counter-box{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:30px;
+
+}
+
+.counter-card{
+
+padding:40px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+.counter-card:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 25px #00c6ff;
+
+}
+
+.counter-card h2{
+
+font-size:55px;
+
+color:#00c6ff;
+
+margin-bottom:15px;
+
+}
+
+/*========== CONTACT ==========*/
+
+.contact{
+
+padding:100px 8%;
+
+}
+
+.contact-card{
+
+background:rgba(255,255,255,.08);
+
+padding:45px;
+
+border-radius:25px;
+
+text-align:center;
+
+backdrop-filter:blur(15px);
+
+}
+
+.contact-card p{
+
+font-size:20px;
+
+margin:20px 0;
+
+}
+
+.big{
+
+justify-content:center;
+
+margin-top:30px;
+
+}
+
+/*========== FOOTER ==========*/
+
+footer{
+
+padding:40px;
+
+text-align:center;
+
+background:#030712;
+
+margin-top:80px;
+
+}
+
+footer h2{
+
+margin-bottom:10px;
+
+color:#00c6ff;
+
+}
+
+</style>
+
+<script>
+
+/*========== Typing Animation ==========*/
+
+const words=[
+"MCA Student",
+"Web Developer",
+"Content Creator",
+"Frontend Designer"
+];
+
+let i=0;
+let j=0;
+let current="";
+let deleting=false;
+
+function typing(){
+
+current=words[i];
+
+if(!deleting){
+
+document.getElementById("typing").innerHTML=current.substring(0,j++);
+
+if(j>current.length){
+
+deleting=true;
+
+setTimeout(typing,1000);
+
+return;
+
+}
+
+}
+
+else{
+
+document.getElementById("typing").innerHTML=current.substring(0,j--);
+
+if(j==0){
+
+deleting=false;
+
+i++;
+
+if(i==words.length){
+
+i=0;
+
+}
+
+}
+
+}
+
+setTimeout(typing,deleting?60:120);
+
+}
+
+typing();
+
+/*========== Animated Counters ==========*/
+
+function counter(id,max){
+
+let value=0;
+
+let interval=setInterval(function(){
+
+value++;
+
+document.getElementById(id).innerHTML=value+"+";
+
+if(value>=max){
+
+clearInterval(interval);
+
+}
+
+},40);
+
+}
+
+counter("c1",20);
+counter("c2",15);
+counter("c3",500);
+counter("c4",100);
+function downloadCV(){
+    window.open("ankit(resume).pdf");
+}
+
+function contactPage(){
+    window.location.href="contact.html";
+}
+
+</script>
+
+</body>
+</html>

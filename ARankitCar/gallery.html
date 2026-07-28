@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR Ankit Gallery</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#020617,#0f172a,#111827);
+}
+
+/*================== GALLERY ==================*/
+
+.gallery-section{
+padding:80px 8%;
+}
+
+.gallery-title{
+text-align:center;
+font-size:55px;
+color:white;
+margin-bottom:10px;
+}
+
+.gallery-subtitle{
+text-align:center;
+color:#cbd5e1;
+font-size:18px;
+margin-bottom:50px;
+}
+
+.gallery-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+
+}
+
+.gallery-card{
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:20px;
+
+cursor:pointer;
+
+transition:.5s;
+
+background:#111;
+
+box-shadow:0 15px 30px rgba(0,0,0,.5);
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+.gallery-card img{
+
+width:100%;
+
+height:420px;
+
+object-fit:cover;
+
+transition:.7s;
+
+}
+
+.gallery-card:hover img{
+
+transform:scale(1.15);
+
+filter:brightness(.4);
+
+}
+
+.gallery-card:hover{
+
+transform:translateY(-15px);
+
+box-shadow:0 0 35px cyan;
+
+}
+
+.gallery-overlay{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+background:rgba(0,0,0,.45);
+
+opacity:0;
+
+transition:.5s;
+
+}
+
+.gallery-card:hover .gallery-overlay{
+
+opacity:1;
+
+}
+
+.gallery-overlay h2{
+
+color:white;
+
+margin-bottom:20px;
+
+}
+
+.view-btn{
+
+padding:12px 35px;
+
+border:none;
+
+border-radius:40px;
+
+font-size:17px;
+
+font-weight:bold;
+
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+
+color:white;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+.view-btn:hover{
+
+transform:scale(1.1);
+
+background:linear-gradient(45deg,#ff0055,#ff8c00);
+
+}
+
+/*================ POPUP ================*/
+
+.popup{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+background:rgba(0,0,0,.95);
+
+z-index:9999;
+
+}
+
+.popup img{
+
+max-width:85%;
+
+max-height:85%;
+
+border-radius:20px;
+
+border:4px solid white;
+
+box-shadow:0 0 40px cyan;
+
+animation:zoom .4s;
+
+}
+
+@keyframes zoom{
+
+from{
+
+transform:scale(.5);
+
+}
+
+to{
+
+transform:scale(1);
+
+}
+
+}
+
+.close{
+
+position:absolute;
+
+right:40px;
+
+top:20px;
+
+font-size:60px;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+.close:hover{
+
+color:red;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="gallery-section">
+
+<h1 class="gallery-title">📸 Explore My Gallery</h1>
+
+<p class="gallery-subtitle">
+Every Picture Tells A Story
+</p>
+
+<div class="gallery-grid">
+
+<div class="gallery-card">
+<img src="images/ankit04.jpg.jpeg" onclick="openImage(this.src)">
+<div class="gallery-overlay">
+<h2>My Journey</h2>
+<button class="view-btn">View</button>
+</div>
+</div>
+
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit05.jpg.jpeg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(0)">View</button>
+    </div>
+</div>
+
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit06.jpg.jpeg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(1)">View</button>
+    </div>
+</div>
+
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit07.jpg.jpeg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(2)">View</button>
+    </div>
+</div>
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit08.jpg.jpeg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(2)">View</button>
+    </div>
+</div>
+
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit01.jpg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(2)">View</button>
+    </div>
+</div>
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit02.jpg.jpeg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(2)">View</button>
+    </div>
+</div>
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit03.jpg.jpeg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(2)">View</button>
+    </div>
+</div>
+<div class="gallery-card">
+    <img class="gallery-img" src="images/ankit03.jpg.jpeg">
+    <div class="gallery-overlay">
+        <h2></h2>
+        <button class="view-btn" onclick="openImage(2)">View</button>
+    </div>
+</div>
+
+
+
+
+</div>
+
+</section>
+
+<div class="popup" id="popup">
+
+<span class="close" onclick="closeImage()">&times;</span>
+
+<img id="popupImg">
+
+</div>
+
+<script>
+
+const cards=document.querySelectorAll(".gallery-card");
+
+window.addEventListener("scroll",()=>{
+
+cards.forEach(card=>{
+
+const top=card.getBoundingClientRect().top;
+
+if(top<window.innerHeight-80){
+
+card.style.opacity="1";
+
+card.style.transform="translateY(0)";
+
+card.style.transition=".8s";
+
+}
+
+});
+
+});
+
+function openImage(src){
+
+document.getElementById("popup").style.display="flex";
+
+document.getElementById("popupImg").src=src;
+
+}
+
+function closeImage(){
+
+document.getElementById("popup").style.display="none";
+
+}
+
+document.getElementById("popup").onclick=function(e){
+
+if(e.target==this){
+
+closeImage();
+
+}
+
+}
+
+document.addEventListener("keydown",function(e){
+
+if(e.key=="Escape"){
+
+closeImage();
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
